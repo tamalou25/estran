@@ -6,7 +6,7 @@
 #   runtime  ce qui tourne : l'environnement Python et le code, rien d'autre
 #   test     build + outils de développement + tests
 
-FROM python:3.14-slim AS base
+FROM python:3.15-slim AS base
 ENV PYTHONDONTWRITEBYTECODE=1 \
     PYTHONUNBUFFERED=1 \
     PATH=/opt/venv/bin:$PATH
